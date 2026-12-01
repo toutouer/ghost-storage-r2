@@ -22,7 +22,7 @@
   "author": "toutouer",
   "license": "ISC",
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.721.0",
+    "@aws-sdk/client-s3": "^3.1179.0",
     "ghost-storage-base": "^1.0.0"
   },
   "devDependencies": {
